@@ -1,0 +1,17 @@
+{
+  "name": "puppeteer-homework-75",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+   "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "jest": "^30.4.2",
+    "puppeteer": "^24.43.1"
+  }
+}
